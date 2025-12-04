@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4badba5c0a589e54dbf4bd46343b955f, type: 3}
+  m_Name: DataLevel2
+  m_EditorClassIdentifier: 
+  SceneName: Level2
+  LevelName: Lemon squeezy
+  SaveData:
+    Key: Level2
+    EasyCompletion: 0
+    HardCompletion: 0
+  EasyDataSet:
+    MovementSpeed: 0.5
+    FallSpeed: 0.5
+    FallFastSpeed: 1
+    GlideSpeed: 0.3
+    ClimbSpeed: 0.5
+    AcidShieldCount: 10
+    SpawnRate: 3
+    PowerUpSet:
+      GuardNumber: 1
+      UmbrellaNumber: 15
+      ClimbNumber: 20
+      AcidShieldNumber: 20
+  HardDataSet:
+    MovementSpeed: 0.7
+    FallSpeed: 0.7
+    FallFastSpeed: 1.4
+    GlideSpeed: 0.4
+    ClimbSpeed: 0.7
+    AcidShieldCount: 8
+    SpawnRate: 2
+    PowerUpSet:
+      GuardNumber: 2
+      UmbrellaNumber: 5
+      ClimbNumber: 20
+      AcidShieldNumber: 17
+  TargetBronze: 1
+  TargetSilver: 3
+  TargetGold: 5
+  SpawnAmount: 7

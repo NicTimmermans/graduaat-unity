@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4badba5c0a589e54dbf4bd46343b955f, type: 3}
+  m_Name: DataLevel3
+  m_EditorClassIdentifier: 
+  SceneName: Level3
+  LevelName: Luck of the draw
+  SaveData:
+    Key: Level3
+    EasyCompletion: 2
+    HardCompletion: 1
+  EasyDataSet:
+    MovementSpeed: 1.2
+    FallSpeed: 1.2
+    FallFastSpeed: 1.4
+    GlideSpeed: 0.4
+    ClimbSpeed: 1.2
+    AcidShieldCount: 5
+    SpawnRate: 10
+    PowerUpSet:
+      GuardNumber: 0
+      UmbrellaNumber: 0
+      ClimbNumber: 0
+      AcidShieldNumber: 5
+  HardDataSet:
+    MovementSpeed: 0.9
+    FallSpeed: 0.9
+    FallFastSpeed: 1
+    GlideSpeed: 0.3
+    ClimbSpeed: 0.9
+    AcidShieldCount: 3
+    SpawnRate: 15
+    PowerUpSet:
+      GuardNumber: 0
+      UmbrellaNumber: 0
+      ClimbNumber: 0
+      AcidShieldNumber: 3
+  TargetBronze: 1
+  TargetSilver: 2
+  TargetGold: 3
+  SpawnAmount: 3

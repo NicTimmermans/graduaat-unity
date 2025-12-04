@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4badba5c0a589e54dbf4bd46343b955f, type: 3}
+  m_Name: DataLevel1
+  m_EditorClassIdentifier: 
+  SceneName: Level1
+  LevelName: Easy peasy
+  SaveData:
+    Key: Level1
+    EasyCompletion: 0
+    HardCompletion: 0
+  EasyDataSet:
+    MovementSpeed: 0.5
+    FallSpeed: 0.5
+    FallFastSpeed: 1
+    GlideSpeed: 0.3
+    ClimbSpeed: 0.5
+    AcidShieldCount: 10
+    SpawnRate: 2
+    PowerUpSet:
+      GuardNumber: 2
+      UmbrellaNumber: 20
+      ClimbNumber: 10
+      AcidShieldNumber: 15
+  HardDataSet:
+    MovementSpeed: 0.8
+    FallSpeed: 0.8
+    FallFastSpeed: 1.4
+    GlideSpeed: 0.4
+    ClimbSpeed: 0.8
+    AcidShieldCount: 7
+    SpawnRate: 1
+    PowerUpSet:
+      GuardNumber: 1
+      UmbrellaNumber: 10
+      ClimbNumber: 10
+      AcidShieldNumber: 10
+  TargetBronze: 5
+  TargetSilver: 8
+  TargetGold: 10
+  SpawnAmount: 11
